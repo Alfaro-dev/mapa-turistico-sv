@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LCF6VK4RRZ.com.mapsv.mapaTuristicoApp"],
+        "components": [
+          { "/": "/lugar/*", "comment": "Ficha de un lugar (también el enlace de Compartir)" },
+          { "/": "/", "#": "b-*", "comment": "Negocio en el mapa" }
+        ]
+      }
+    ]
+  }
+}
